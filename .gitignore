@@ -1,0 +1,25 @@
+# Local environments and Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local credentials and machine-specific files
+clearml.conf
+.clearml.conf
+.env
+.env.*
+!.env.example
+notes.docx
+
+# Datasets, downloaded data, and generated results
+Dataset/
+data/
+Notebooks/data/
+outputs/
+results/
+
+# Editor and operating-system artifacts
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
